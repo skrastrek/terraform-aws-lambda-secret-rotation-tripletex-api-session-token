@@ -9,8 +9,8 @@
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
-    "@aws-sdk/client-secrets-manager": "^3.1160.0",
+    "@types/node": "^26.6.11",
+    "@aws-sdk/client-secrets-manager": "^3.1179.0",
     "esbuild": "^0.28.2"
   },
   "scripts": {
